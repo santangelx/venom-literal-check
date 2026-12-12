@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "venom-literal-check",
+  "description": "Temporary control for the org-address test. Delete after testing.",
+  "owner": {
+    "name": "Venom Labs",
+    "url": "https://venomlabs.dev"
+  },
+  "plugins": [
+    {
+      "name": "venom-literal",
+      "description": "Control: same server with a plain address.",
+      "source": "./literal",
+      "category": "productivity"
+    }
+  ]
+}
